@@ -3,6 +3,7 @@ package es.thefactory.hellospringdatajpa.config;
 import jakarta.persistence.EntityManagerFactory;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.context.annotation.PropertySource;
 import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
@@ -22,6 +23,7 @@ import javax.sql.DataSource;
  */
 @Configuration
 @EnableTransactionManagement
+@ComponentScan(basePackages = "${app.component.packages-to-scan}")
 @EnableJpaRepositories(basePackages = "${jpa.repository.packages-to-scan}")
 @PropertySource(value = "classpath:application.properties")
 public class AppConfig {
