@@ -1,5 +1,6 @@
 package es.thefactory.hellospringdatajpa;
 
+import es.thefactory.hellospringdatajpa.config.AppConfig;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
 /**
@@ -14,7 +15,7 @@ public class Application {
     static void main(String[] args) {
         try (
             AnnotationConfigApplicationContext applicationContext =
-                new AnnotationConfigApplicationContext(Application.class)) {
+                new AnnotationConfigApplicationContext(AppConfig.class)) {
         }
     }
 }
