@@ -13,6 +13,7 @@
     </appender>
 
     <logger name="org.hibernate.HQL_FUNCTIONS" level="INFO"/>
+    <logger name="org.hibernate.SQL" level="DEBUG"/>
 
     <root level="DEBUG">
         <appender-ref ref="STDOUT"/>
